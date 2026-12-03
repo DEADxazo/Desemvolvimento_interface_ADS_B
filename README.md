@@ -27,76 +27,75 @@
 | **Instituição** | CEUB |
 | **Professora** | Kadidja Valéria |
 
-Sou estudante de Análise e Desenvolvimento de Sistemas e utilizo este repositório para documentar minha evolução prática em desenvolvimento web. Aqui estão reunidos exercícios, laboratórios e projetos realizados durante a disciplina.
+Sou estudante de Análise e Desenvolvimento de Sistemas e utilizo este repositório para documentar minha evolução prática em desenvolvimento web. Aqui estão reunidos exercícios, laboratórios, materiais de estudo e projetos realizados durante a disciplina.
 
 ## 🧭 Navegação rápida
 
 - [Sobre o repositório](#-sobre-o-repositório)
-- [Estrutura do projeto](#-estrutura-do-projeto)
-- [Aula 01 — Introdução ao JavaScript](#-aula-01--introdução-ao-javascript)
-- [Tecnologias](#-tecnologias-e-ferramentas)
+- [Estrutura atual](#-estrutura-atual-do-repositório)
+- [Conteúdos estudados](#-conteúdos-estudados)
+- [Tecnologias](#-stack-de-desenvolvimento)
 - [Como executar](#-como-executar)
 - [Evolução do aprendizado](#-evolução-do-aprendizado)
 
 ## 📌 Sobre o repositório
 
-O objetivo deste espaço é aplicar os conteúdos estudados em sala por meio de exercícios, experimentações e pequenos projetos. A organização por pastas facilita localizar os materiais e acompanhar a evolução dos conhecimentos — dos fundamentos de programação à construção de interfaces interativas.
+O objetivo deste espaço é aplicar os conteúdos estudados por meio de exercícios, experimentações e pequenos projetos. A organização em pastas facilita localizar os materiais e acompanhar a evolução dos conhecimentos — dos fundamentos de programação à construção de interfaces interativas.
 
-## 🗂️ Estrutura do projeto
-
-A estrutura abaixo representa as principais áreas disponíveis no repositório:
+## 🗂️ Estrutura atual do repositório
 
 | Pasta | Conteúdo |
 |:--|:--|
-| [Aula 2](./Aula%202/) | Atividades e laboratórios da segunda aula |
-| [Aula 3](./Aula%203/) | Arquivos HTML, CSS, JavaScript e evidências |
-| [FrameworkCSS](./FrameworkCSS/) | Material de estudo e laboratório de CSS |
-| [JavaScript](./JavaScript/) | Atividades práticas e materiais de JavaScript |
-| [ProjetoWeb](./ProjetoWeb/) | Arquivos relacionados ao projeto web |
+| [projetos](./projetos/) | Reúne as atividades e os materiais das Aulas 01, 02 e 03. |
+| [FrameworkCSS](./FrameworkCSS/) | Materiais de estudo e atividades relacionados a CSS e frameworks. |
+| [JavaScript](./JavaScript/) | Exercícios práticos e materiais de estudo de JavaScript. |
+| [portifolio](./portifolio/) | Arquivos relacionados ao desenvolvimento do portfólio. |
+| [projeto web](./projeto%20web/) | Arquivos e recursos do projeto web. |
 
-> A estrutura pode ser ampliada conforme novas aulas, atividades e projetos forem desenvolvidos.
+### 📂 Organização das aulas
 
+Dentro da pasta **projetos**, estão organizadas as atividades das três primeiras aulas:
 
+- **Aula 01** — atividades e conteúdos introdutórios.
+- **Aula 02** — exercícios e práticas da segunda aula.
+- **Aula 03** — exercícios e práticas da terceira aula.
 
-### 📘 Aula 01 — Fundamentos JavaScript
+> Os arquivos originais e as atividades são mantidos em suas respectivas pastas. Esta documentação serve para facilitar a navegação pelo repositório.
 
-- Variáveis.
+## 📚 Conteúdos estudados
+
+### 📘 Fundamentos de JavaScript
+
+- Variáveis e constantes.
 - Tipos de dados.
 - Operadores.
+- Entrada e processamento de informações.
 
-### 📗 Aula 02 — Condicionais e DOM
+### 📗 Condicionais e lógica de programação
 
-- Interfaces que recebem dados.
 - Estruturas condicionais.
-- Interfaces que tomam decisões.
+- Tomada de decisões no código.
+- Construção de soluções a partir de regras.
 
-### 📙 Aula 03 — Estruturas de repetição e funções
+### 📙 Estruturas de repetição e funções
 
 - Estruturas de repetição.
-- Criação de funções.
-- Automatização e reutilização de código.
+- Criação e chamada de funções.
+- Reutilização e organização de código.
 
-### 📕 Aula 04 — Eventos e manipulação do DOM
+### 📕 HTML, CSS e interfaces web
 
-- Eventos em JavaScript.
-- Manipulação do DOM.
-- Interatividade nas páginas web.
+- Estruturação de páginas com HTML.
+- Estilização com CSS.
+- Construção e organização de interfaces.
+- Integração de JavaScript com páginas web.
 
-### 🚀 Aulas seguintes — Projetos integradores
+### 🚀 Projetos e atividades práticas
 
-- Desenvolvimento de interfaces completas.
-- Integração dos conhecimentos estudados.
-- Criação de projetos práticos.
-
----
-
-## 📈 Evolução do aprendizado
-
-Este repositório representa minha trajetória de aprendizado em desenvolvimento web, reunindo atividades, códigos e projetos desenvolvidos ao longo da disciplina.
-
-O objetivo é evoluir continuamente na programação, aprimorando minhas habilidades técnicas e construindo uma base sólida para futuros projetos.
-
-Cada atividade representa uma etapa do desenvolvimento das minhas competências em programação, lógica computacional e criação de interfaces.
+- Desenvolvimento de páginas e interfaces.
+- Aplicação dos conteúdos estudados.
+- Organização de arquivos e projetos.
+- Prática contínua com Git e GitHub.
 
 ---
 
@@ -110,13 +109,33 @@ Cada atividade representa uma etapa do desenvolvimento das minhas competências 
 
 ---
 
+## ▶️ Como executar
+
+Clone o repositório:
+
+```bash
+git clone https://github.com/DEADxazo/Desemvolvimento_interface_ADS_B.git
+```
+
+Depois, abra a pasta no Visual Studio Code. Para visualizar páginas web, abra o arquivo HTML correspondente no navegador ou utilize uma extensão de servidor local, quando necessário.
+
+## 📈 Evolução do aprendizado
+
+Este repositório representa minha trajetória de aprendizado em desenvolvimento web, reunindo atividades, códigos, materiais e projetos desenvolvidos ao longo da formação.
+
+O objetivo é evoluir continuamente na programação, aprimorando minhas habilidades técnicas e construindo uma base sólida para projetos cada vez mais completos.
+
+Cada atividade representa uma etapa do desenvolvimento das minhas competências em lógica computacional, programação e criação de interfaces.
+
+---
+
 <div align="center">
 
   ### 🚀 Construindo conhecimento, linha por linha.
 
-  **Desenvolvido durante a disciplina Desenvolvimento de Interface.**
+  **Desenvolvido durante a formação em Análise e Desenvolvimento de Sistemas.**
 
-  *Análise e Desenvolvimento de Sistemas — ADS*
+  *CEUB — Análise e Desenvolvimento de Sistemas (ADS)*
 
   **Tecnologias:** HTML5 • CSS3 • JavaScript • Git • GitHub
 
