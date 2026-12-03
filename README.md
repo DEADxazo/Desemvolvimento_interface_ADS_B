@@ -10,7 +10,7 @@
 
 # Desenvolvimento de Interface — ADS B
 
-**Estudante:** Enzo Noronha Costa Sousa
+**Estudante:** samuel machado magalhães
 
 **Curso:** Análise e Desenvolvimento de Sistemas
 
