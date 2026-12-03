@@ -94,7 +94,3 @@ A cada aula, o estudante acrescentará um novo projeto ou atividade ao mesmo rep
 - Integração dos conhecimentos estudados.
 - Criação de projetos práticos.
 
-
-</div>
-
-
