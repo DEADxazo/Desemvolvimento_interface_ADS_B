@@ -1,29 +1,42 @@
-<div align="center">
+ <div align="center">
+
   <img src="banner_github_ads (1).png" width="100%" alt="Banner de Desenvolvimento de Interfaces ADS">
+
+  <br>
+
+  # ⚡ DESENVOLVIMENTO DE INTERFACES — ADS
+
+  **Repositório acadêmico | Projetos Web | JavaScript**
+
+  <br>
+
+  ![Status](https://img.shields.io/badge/Status-Em%20desenvolvimento-2ea44f?style=for-the-badge)
+  ![Curso](https://img.shields.io/badge/Curso-ADS-blue?style=for-the-badge)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-yellow?style=for-the-badge)
+  ![GitHub](https://img.shields.io/badge/GitHub-Repositório-181717?style=for-the-badge&logo=github)
+
 </div>
 
 ---
 
-<div align="center">
+## 👨‍💻 Sobre o estudante
 
-# ⚡ Desenvolvimento de Interfaces — ADS
-
-
-**Estudante:** samuel machado magalhães
-
-**Curso:** Análise e Desenvolvimento de Sistemas
-
-**Disciplina:** Desenvolvimento de Interface Turma B
-
-**Professora:** Kadidja Valéria
+| Informação | Descrição |
+|:---|:---|
+| **Estudante** | Samuel Machado Magalhães |
+| **Curso** | Análise e Desenvolvimento de Sistemas |
+| **Disciplina** | Desenvolvimento de Interface — Turma B |
+| **Professora** | Kadidja Valéria |
 
 ---
 
-# 💻 Projetos Web — Desenvolvimento de Interface
+## 📌 Sobre o projeto
 
-Repositório dedicado às atividades práticas desenvolvidas durante a disciplina **Desenvolvimento de Interface**.
+Este repositório reúne as atividades práticas desenvolvidas durante a disciplina **Desenvolvimento de Interface**, com o objetivo de aplicar os conhecimentos adquiridos em sala de aula por meio de exercícios, experimentações e pequenos projetos.
 
-O objetivo é aplicar os conhecimentos adquiridos em sala de aula por meio de exercícios, experimentações e pequenos projetos, utilizando tecnologias fundamentais para o desenvolvimento web.
+O projeto documenta minha evolução no desenvolvimento web, desde os fundamentos da programação com JavaScript até a construção de interfaces interativas e projetos integradores.
+
+As atividades são organizadas por aula, facilitando a consulta dos códigos, o acompanhamento do aprendizado e a evolução contínua das habilidades técnicas.
 
 ---
 
@@ -41,14 +54,16 @@ O objetivo é aplicar os conhecimentos adquiridos em sala de aula por meio de ex
 
 ### 🛠️ Atividades desenvolvidas
 
-- Cadastro simples de usuário.
-- Calculadora de operações matemáticas.
-- Calculadora de média de notas.
+| Atividade | Descrição |
+|:---|:---|
+| Cadastro simples de usuário | Entrada e armazenamento de informações. |
+| Calculadora matemática | Realização de operações matemáticas. |
+| Calculadora de média | Cálculo de médias de notas. |
 
-### 💡 Tecnologias utilizadas
+### 💻 Tecnologias e ferramentas utilizadas
 
 | Tecnologia | Aplicação |
-|---|---|
+|:---|:---|
 | HTML5 | Estrutura das páginas |
 | CSS3 | Estilização das interfaces |
 | JavaScript | Lógica e interatividade |
@@ -56,7 +71,7 @@ O objetivo é aplicar os conhecimentos adquiridos em sala de aula por meio de ex
 | GitHub | Hospedagem dos projetos |
 | Visual Studio Code | Ambiente de desenvolvimento |
 
-### ▶️ Como executar
+### ▶️ Como executar os projetos
 
 1. Faça o download ou clone este repositório.
 2. Abra a pasta correspondente à aula desejada.
@@ -68,6 +83,7 @@ O objetivo é aplicar os conhecimentos adquiridos em sala de aula por meio de ex
 Nesta aula, foram estudados os fundamentos da linguagem JavaScript, incluindo declaração de variáveis, tipos de dados e operadores.
 
 **Principais aprendizados:**
+
 - Compreensão da estrutura básica do JavaScript.
 - Utilização de variáveis para armazenar informações.
 - Aplicação de operadores em expressões.
@@ -121,7 +137,28 @@ Este repositório representa minha trajetória de aprendizado em desenvolvimento
 
 O objetivo é evoluir continuamente na programação, aprimorando minhas habilidades técnicas e construindo uma base sólida para futuros projetos.
 
+Cada atividade representa uma etapa do desenvolvimento das minhas competências em programação, lógica computacional e criação de interfaces.
+
 ---
 
-**Desenvolvido durante a disciplina Desenvolvimento de Interface.**  
-**Tecnologias:** HTML5 • CSS3 • JavaScript • Git • GitHub
+## 🛠️ Stack de desenvolvimento
+
+<div align="center">
+
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,git,github,vscode" alt="Tecnologias utilizadas">
+
+</div>
+
+---
+
+<div align="center">
+
+  ### 🚀 Construindo conhecimento, linha por linha.
+
+  **Desenvolvido durante a disciplina Desenvolvimento de Interface.**
+
+  *Análise e Desenvolvimento de Sistemas — ADS*
+
+  **Tecnologias:** HTML5 • CSS3 • JavaScript • Git • GitHub
+
+</div>
