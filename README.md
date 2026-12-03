@@ -8,7 +8,6 @@
 
 # ⚡ Desenvolvimento de Interfaces — ADS
 
-# Desenvolvimento de Interface — ADS B
 
 **Estudante:** samuel machado magalhães
 
